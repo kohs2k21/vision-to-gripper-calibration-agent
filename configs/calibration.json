@@ -1,0 +1,9 @@
+{
+  "alpha": 0.5,
+  "max_step_xy_cm": 0.5,
+  "xy_threshold_cm": 1.0,
+  "max_xy_iterations": 15,
+  "z_step_cm": 0.5,
+  "max_z_attempts": 5
+}
+

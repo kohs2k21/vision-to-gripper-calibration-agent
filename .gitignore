@@ -1,0 +1,74 @@
+# Agent and local harness instructions
+.codex/
+.agents/
+.claude/
+.cursor/
+.continue/
+.roo/
+.windsurf/
+.aider*
+.clinerules*
+AGENTS.md
+AGENT.md
+CLAUDE.md
+GEMINI.md
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secrets.*
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+
+# IDE and operating-system state
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+~$*
+
+# Local experiment outputs and calibration results
+data/sessions/*
+!data/sessions/.gitkeep
+data/calibration/*
+!data/calibration/.gitkeep
+data/trials/*
+!data/trials/.gitkeep
+data/recordings/
+data/captures/
+data/raw/
+outputs/
+artifacts/
+
+# Camera/video captures are local unless explicitly curated later
+*.avi
+*.mov
+*.mp4
+*.mkv

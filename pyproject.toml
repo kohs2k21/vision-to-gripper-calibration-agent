@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-to-gripper-calibration-agent"
+version = "0.1.0"
+description = "LLM-agent-assisted vision-to-gripper calibration for RaccoonBot"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "opencv-contrib-python>=4.8", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+robot = ["roboid>=1.7.3"]
+
+[project.scripts]
+calibration-harness = "calibration_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

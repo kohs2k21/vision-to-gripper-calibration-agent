@@ -1,0 +1,13 @@
+{
+  "paper_width_cm": 29.7,
+  "paper_height_cm": 21.0,
+  "marker_size_cm": 3.0,
+  "marker_edge_margin_cm": 0.5,
+  "marker_positions_cm": {
+    "0": [2.0, 2.0],
+    "1": [27.7, 2.0],
+    "2": [27.7, 19.0],
+    "3": [2.0, 19.0]
+  }
+}
+

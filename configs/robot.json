@@ -1,0 +1,10 @@
+{
+  "x_range_cm": [-20.0, 20.0],
+  "y_range_cm": [-10.0, 20.0],
+  "z_range_cm": [0.0, 28.25],
+  "speed_range": [1, 50],
+  "safe_z_cm": 8.0,
+  "approach_z_cm": 4.0,
+  "grasp_z_cm": 1.0
+}
+
